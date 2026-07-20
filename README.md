@@ -3,7 +3,7 @@ Backend Developer (Go)
 
 📍 Moscow, Russia  
 📬 kastet8128@gmail.com / kyunev@yandex.ru   
-💼 Open to work
+💼 
 
 ---
 
